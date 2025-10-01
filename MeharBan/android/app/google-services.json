@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1062521567432",
+    "project_id": "mehrban-85fcf",
+    "storage_bucket": "mehrban-85fcf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062521567432:android:ffe8e2d4109874e8428dfd",
+        "android_client_info": {
+          "package_name": "com.example.donation_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2oawtzm7so4pe8wmDdndMnU_XTucst9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+donor -> history, donation types, curd, reports
+user -> donation show, show near base, 
+ngo -> donation show, show near base, emergence request, first request donor
+admin -> donation show, approve donation, curd
+
+global -> chatting, notification, auth, profile mangement, rating/reviews, points,
+	  disount based on points, 
+
+
+first phase -> auth, admin curd, donation posting
+
